@@ -1,6 +1,6 @@
 cask "ampere" do
-  version "2026.1203.141812"
-  sha256 "fb1a61cc955dc5da4e45735349f79e923927416e7ab47f02a85cb16a212e368f"
+  version "2026.1204.142119"
+  sha256 "1430b67cd0bf35a8cbf37f46cd91d05436f96b7d4915e5933723e0d1eef57b05"
 
   url "https://github.com/app-dist/ampere-releases/releases/download/mac-v#{version}/Ampere-#{version}.dmg"
   name "Ampere"
